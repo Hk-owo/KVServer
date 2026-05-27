@@ -1,0 +1,10 @@
+2026/05/26 17:25:30 KV gRPC listening on :50052
+gRPC server listening on :50052
+node 2 starting election, term 53
+sending vote request to 2 peers
+sending to peer 1
+sending to peer 3
+got vote response: granted=false term=53
+got vote response: granted=true term=53
+vote count: 2, need: 2
+node 2 becoming leader

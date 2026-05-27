@@ -1,0 +1,13 @@
+server:
+  tcp_addr: ":9736"
+  grpc_addr: ":50051"
+  raft_addr: ":7001"
+  node_id: 1
+
+peers:
+  2:
+    raft_addr: "localhost:7002"
+    kv_addr: "localhost:50052"
+  3:
+    raft_addr: "localhost:7003"
+    kv_addr: "localhost:50053"
