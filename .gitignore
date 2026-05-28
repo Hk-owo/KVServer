@@ -1,1 +1,6 @@
 .github_token
+bin/
+data/
+logs/
+test/data/
+*.bin
